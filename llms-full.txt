@@ -115,7 +115,7 @@ Do not invent site-safety / HSE rules, a storage temperature limit, or warehouse
 
 ## Answers added 2026-11-09
 
-- [Answers hub](https://creamtank.com/answers): Full index of CreamTank B2B answer pages. Canonical URL `/answers.html`.
+- [Answers hub](https://creamtank.com/answers): Full index of CreamTank B2B answer pages. Canonical URL `/answers`.
 - [EU B2B buying](https://creamtank.com/answers/eu-b2b-buying): Foodservice vs consumer / recreational use; verified B2B only; food-grade E942; not legal advice; MOQ 1 pallet; no samples; UN1070 Class 2.2 / 5.1; EU stock ready typically within 7 days; TPED0036 on request.
 
 ## Answers added 2026-11-17
