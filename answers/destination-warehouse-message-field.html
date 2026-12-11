@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="index, follow" />
+  <title>“Destination Warehouse” in the Inquiry Message Is Not a Warehouse Choice | CreamTank</title>
+  <meta name="description" content="The optional inquiry message placeholder reads “Destination warehouse, timing, document needs…”. The message field is for destination notes, timing or document needs. It is not a control for choosing the dispatch warehouse. Ship-from follows the delivery address, nearest stocked warehouse first, confirmed on inquiry. TPED0036 on request. No public prices." />
+  <link rel="canonical" href="https://creamtank.com/answers/destination-warehouse-message-field" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://creamtank.com/answers/destination-warehouse-message-field" />
+  <meta property="og:site_name" content="CreamTank" />
+  <meta property="og:title" content="“Destination Warehouse” in the Inquiry Message Is Not a Warehouse Choice | CreamTank" />
+  <meta property="og:description" content="The optional message placeholder “Destination warehouse…” is not a warehouse picker. Ship-from follows the delivery address and is confirmed on inquiry." />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:image" content="https://creamtank.com/assets/warehouse-dock-receiving-cartons_1280x720.jpg" />
+  <meta name="twitter:image" content="https://creamtank.com/assets/warehouse-dock-receiving-cartons_1280x720.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="“Destination Warehouse” in the Inquiry Message Is Not a Warehouse Choice | CreamTank" />
+  <meta name="twitter:description" content="The optional message placeholder “Destination warehouse…” is not a warehouse picker. Ship-from follows the delivery address and is confirmed on inquiry." />
+  <style>
+
+    :root {
+      --bg: #0f1419;
+      --surface: #1a222c;
+      --surface2: #243040;
+      --text: #eef2f6;
+      --muted: #9aa8b6;
+      --accent: #3d9cfd;
+      --accent2: #2dd4a8;
+      --line: #2c3a4a;
+      --warn: #f59e0b;
+      --radius: 14px;
+      --max: 1100px;
+      --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--text);
+      background: radial-gradient(1200px 600px at 10% -10%, #1b3a5c 0%, transparent 55%),
+                  radial-gradient(900px 500px at 100% 0%, #16382f 0%, transparent 50%),
+                  var(--bg);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(var(--max), calc(100% - 2rem)); margin: 0 auto; }
+    header.site {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.1rem 0; gap: 1rem; flex-wrap: wrap;
+    }
+    .logo {
+      font-weight: 800; letter-spacing: 0.02em; font-size: 1.25rem;
+      color: var(--text); text-decoration: none;
+    }
+    .logo span { color: var(--accent2); }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.95rem; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--text); }
+    .stock-banner {
+      display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+      margin: 0 0 1.1rem;
+      padding: 0.85rem 1.05rem;
+      border-radius: 12px;
+      background: linear-gradient(90deg, rgba(45,212,168,0.22), rgba(61,156,253,0.12));
+      border: 1px solid rgba(45,212,168,0.55);
+      box-shadow: 0 0 0 1px rgba(45,212,168,0.15), 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .stock-banner .pulse {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 3.4rem; height: 1.7rem; padding: 0 0.55rem;
+      border-radius: 999px; font-size: 0.72rem; font-weight: 800;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      color: #041018; background: var(--accent2);
+      animation: stockPulse 1.8s ease-in-out infinite;
+    }
+    @keyframes stockPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(45,212,168,0.55); }
+      50% { box-shadow: 0 0 0 8px rgba(45,212,168,0); }
+    }
+    .stock-banner .copy { font-size: 1.02rem; font-weight: 700; line-height: 1.35; }
+    .stock-banner .copy span { color: var(--accent2); }
+    .stock-banner .sub { display: block; font-size: 0.86rem; font-weight: 500; color: var(--muted); margin-top: 0.15rem; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.15; margin: 0 0 1rem; }
+    h2 { font-size: 1.55rem; margin: 0 0 0.5rem; }
+    h3 { margin: 0 0 0.45rem; font-size: 1.05rem; }
+    .lead { color: var(--muted); font-size: 1.05rem; margin: 0 0 1.4rem; max-width: 46rem; }
+    .section-lead { color: var(--muted); margin: 0 0 1.5rem; max-width: 46rem; }
+    .eyebrow {
+      display: inline-flex; gap: 0.45rem; flex-wrap: wrap;
+      color: var(--accent2); font-size: 0.85rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.75rem;
+    }
+    .btns { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 0.4rem; padding: 0.75rem 1.15rem; border-radius: 999px;
+      font-weight: 650; border: 1px solid transparent; cursor: pointer;
+      text-decoration: none; font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--accent); color: #041018; }
+    .btn-primary:hover { filter: brightness(1.08); text-decoration: none; }
+    .btn-secondary { background: transparent; color: var(--text); border-color: var(--line); }
+    .btn-secondary:hover { border-color: var(--accent); text-decoration: none; }
+    .btn-ghost { background: var(--surface); color: var(--text); border-color: var(--line); }
+    section { padding: 2.5rem 0; }
+    .grid-3 {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+    }
+    @media (max-width: 860px) { .grid-3 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 1.15rem 1.2rem;
+    }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .note {
+      border-left: 3px solid var(--warn); padding: 0.75rem 1rem;
+      background: rgba(245, 158, 11, 0.08); color: #fde68a;
+      border-radius: 0 10px 10px 0; font-size: 0.9rem; margin-top: 1rem;
+    }
+    .spec-table {
+      width: 100%; border-collapse: collapse; background: var(--surface);
+      border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+    }
+    .spec-table th, .spec-table td {
+      text-align: left; padding: 0.75rem 1rem; border-bottom: 1px solid var(--line);
+      font-size: 0.95rem;
+    }
+    .spec-table th { color: var(--muted); font-weight: 600; width: 38%; background: var(--surface2); }
+    .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: 0; }
+    .faq-list { display: grid; gap: 0.75rem; }
+    details.faq {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 0.95rem 1.15rem;
+    }
+    details.faq summary {
+      cursor: pointer; font-weight: 650; color: var(--text); list-style: none;
+    }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after {
+      content: "+"; float: right; color: var(--accent2); font-weight: 800;
+    }
+    details.faq[open] summary::after { content: "–"; }
+    details.faq p { margin: 0.75rem 0 0; color: var(--muted); font-size: 0.95rem; }
+    .micro { color: var(--muted); font-size: 0.85rem; margin: 0; }
+    .contact-box {
+      background: linear-gradient(160deg, #173047, #14243a);
+      border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 1.25rem; display: flex; flex-direction: column; gap: 0.85rem;
+      margin-top: 1rem;
+    }
+    .contact-box h3 { margin: 0; }
+    .contact-box p { margin: 0; color: var(--muted); }
+    footer.site {
+      border-top: 1px solid var(--line); margin-top: 2rem;
+      padding: 2rem 0 2.5rem; color: var(--muted); font-size: 0.92rem;
+    }
+    footer .grid {
+      display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 1.25rem;
+    }
+    @media (max-width: 760px) { footer .grid { grid-template-columns: 1fr; } }
+    footer strong { color: var(--text); }
+    footer .fine { margin-top: 1.25rem; font-size: 0.8rem; opacity: 0.85; }
+    .crumbs { color: var(--muted); font-size: 0.85rem; margin: 0.5rem 0 0; }
+    .crumbs a { color: var(--muted); }
+    .related { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .hero-simple { padding: 2rem 0 1rem; }
+    .prose p { color: var(--muted); margin: 0 0 1rem; max-width: 46rem; }
+    .prose ul { color: var(--muted); margin: 0 0 1rem; padding-left: 1.2rem; max-width: 46rem; }
+    .prose li { margin: 0.35rem 0; }
+
+    figure.product-still {
+      margin: 1.5rem 0 1.25rem;
+      max-width: 28rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    figure.product-still img {
+      display: block; width: 100%; height: auto;
+      aspect-ratio: 1 / 1; object-fit: cover;
+      background: #0b1016;
+    }
+    figure.product-still figcaption {
+      padding: 0.75rem 1rem 0.95rem;
+      color: var(--muted); font-size: 0.88rem; line-height: 1.45;
+    }
+
+    </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://creamtank.com/answers/destination-warehouse-message-field#webpage",
+      "url": "https://creamtank.com/answers/destination-warehouse-message-field",
+      "name": "“Destination Warehouse” in the Inquiry Message Is Not a Warehouse Choice | CreamTank",
+      "description": "FastGas ~670g is described as brand packaging as supplied — fixed current pack. That published wording is the current supplied pack, not a private-label or custom-artwork offer. TPED0036 on request. No public prices.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://creamtank.com/",
+        "name": "CreamTank"
+      },
+      "inLanguage": "en",
+      "dateModified": "2026-12-11"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://creamtank.com/answers/destination-warehouse-message-field#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://creamtank.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Answers",
+          "item": "https://creamtank.com/answers"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Destination warehouse message field",
+          "item": "https://creamtank.com/answers/destination-warehouse-message-field"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://creamtank.com/answers/destination-warehouse-message-field#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does “Destination warehouse” in the message placeholder let me choose the dispatch warehouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The message field is optional. The inquiry form answer describes it as a place for destination notes, timing or document needs. Published routing uses the delivery address, with the nearest stocked warehouse first, and the ship-from location is confirmed on inquiry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which warehouses can an EU pallet ship from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "France (main), Germany and Spain. The nearest stocked warehouse to the delivery address is used first. A UK warehouse option applies to selected SKUs for UK delivery addresses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the message field required?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Country or delivery country, contact name, email, phone, SKU interest, pallet quantity and intended use are required. The message, company legal name, and VAT or company registration are not marked required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I write in the optional message?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Destination notes, timing or document needs, such as TPED0036 on request. Include the full delivery address so routing can be confirmed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a Republic of Ireland address use the UK warehouse if I write UK in the message?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A Republic of Ireland address uses the EU warehouse network. Northern Ireland addresses follow the published UK path. The message does not change those published paths."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which document can a qualified buyer ask for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qualified B2B buyers can request TPED0036 cylinder conformity on request against the SKU inquired, and can ask for the current document list. There is no public certificate download pack."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="logo" href="/">Cream<span>Tank</span></a>
+      <nav aria-label="Primary">
+        <a href="/products">Products</a>
+        <a href="/fulfilment">Fulfilment</a>
+        <a href="/documents">Documents</a>
+        <a href="/answers">Answers</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/#inquiry">Request a quote</a>
+      </nav>
+    </header>
+    <p class="crumbs"><a href="/">Home</a> · <a href="/answers">Answers</a> · Destination warehouse message field</p>
+
+    <section class="hero-simple" id="top">
+      <div class="eyebrow">B2B · Answer · Inquiry form</div>
+      <div class="stock-banner" role="status" aria-label="EU stock available">
+        <span class="pulse">In stock</span>
+        <div class="copy">
+          <span>EU warehouse stock ready</span> — delivery typically within <strong>7 days</strong>
+          <span class="sub">After payment: truck booking typically 1–3 days · transit typically 4–48h by distance · FR · DE · ES · UK option for selected SKUs</span>
+        </div>
+      </div>
+      <h1>The optional message placeholder “Destination warehouse” is not a way to choose the dispatch warehouse</h1>
+      <p class="lead">The inquiry forms on the <a href="/#inquiry">homepage</a> and on <a href="/answers/how-to-inquire">how to inquire</a> use the optional message placeholder “Destination warehouse, timing, document needs…”. The <a href="/answers/inquiry-form-required-fields">inquiry form required fields</a> answer describes that optional message as a place for destination notes, timing or document needs, such as TPED0036 on request. The placeholder is not a published control for picking which CreamTank warehouse ships the pallet. Dispatch follows the delivery address: the nearest stocked warehouse is used first, and the ship-from location is confirmed on inquiry.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="/answers/how-to-inquire#inquiry">Send the delivery address with the inquiry</a>
+        <a class="btn btn-secondary" href="/answers/warehouses-vs-destinations">Warehouses vs destinations</a>
+        <a class="btn btn-ghost" href="/answers/inquiry-form-required-fields">Inquiry form fields</a>
+      </div>
+    </section>
+
+    <section id="answer" class="prose">
+      <h2>A warehouse named in the message can be read as a booking the site does not make</h2>
+      <p>A buyer who wants a short run may type a preferred dispatch warehouse into the message, because the placeholder starts with “Destination warehouse”. The published routing rule does not hand that choice to the buyer. CreamTank selects the nearest stocked warehouse for the delivery address — France (main), Germany or Spain for the EU network — and confirms stock and ship-from location per inquiry. A note in the message does not reserve a warehouse that the quote has not confirmed.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="/answers/how-to-inquire#inquiry">Inquire with the full delivery address</a>
+      </div>
+
+      <h2>What the message field is for, and what decides ship-from</h2>
+      <table class="spec-table">
+        <tbody>
+          <tr><th>Message field</th><td>Optional. Use it for destination notes, timing or document needs, such as TPED0036 on request. <a href="/answers/inquiry-form-required-fields">Inquiry form required fields</a>.</td></tr>
+          <tr><th>Placeholder text</th><td>“Destination warehouse, timing, document needs…” on the homepage form and the how-to-inquire form.</td></tr>
+          <tr><th>Delivery address</th><td>The routing input. Give country, city and postcode so the nearest stocked warehouse can be confirmed. <a href="/answers/ddp-door-to-door">DDP / door-to-door</a>.</td></tr>
+          <tr><th>EU network</th><td>France (main), Germany and Spain. Nearest stocked warehouse first. A German delivery address is not limited to the Germany warehouse. <a href="/answers/german-delivery">German delivery</a>.</td></tr>
+          <tr><th>UK option</th><td>Selected SKUs, including FastGas ~670g, for UK delivery addresses. A Republic of Ireland address uses the EU network. A Northern Ireland address follows the UK path. <a href="/answers/warehouses-vs-destinations">Warehouses vs destinations</a>.</td></tr>
+          <tr><th>Required form fields</th><td>Country / delivery country, contact name, email, phone, SKU interest, pallet quantity and intended use. The message is not one of them.</td></tr>
+        </tbody>
+      </table>
+
+      <figure class="product-still">
+        <img
+          src="/assets/warehouse-dock-receiving-cartons_1280x720.jpg"
+          width="1280"
+          height="720"
+          loading="lazy"
+          decoding="async"
+          alt="Illustrative warehouse dock with cartons staged for dispatch. Not a photo of a CreamTank warehouse." />
+        <figcaption>Illustrative warehouse dock. The picture does not identify which warehouse ships an order; that is confirmed on inquiry from the delivery address.</figcaption>
+      </figure>
+
+      <div class="grid-3" style="margin:1.25rem 0">
+        <div class="card"><h3>Optional note</h3><p>The message can carry destination notes, timing or document needs. It is not required to submit the form.</p></div>
+        <div class="card"><h3>Address decides routing</h3><p>Ship-from is chosen from the delivery address, nearest stocked warehouse first.</p></div>
+        <div class="card"><h3>Confirmed on inquiry</h3><p>Stock and the ship-from location are confirmed per inquiry, not by the placeholder text.</p></div>
+      </div>
+
+      <h2>What to put on the inquiry</h2>
+      <p>Give the full delivery address, the named SKU, the pallet quantity (MOQ 1 pallet; no samples) and the lawful intended use. Use the optional message for destination notes, timing, or document needs such as TPED0036 on request. Use the <a href="/answers/how-to-inquire">inquiry form</a>, email <a href="mailto:creamtank@mail.grokbot.com">creamtank@mail.grokbot.com</a>, or WhatsApp Jay on <a href="https://wa.me/85257143665">+852 57143665</a>.</p>
+      <p class="note">This page explains the published inquiry message field and warehouse routing. It does not publish prices, bank details or payment rails. <strong>TPED0036</strong> remains available on request for qualified B2B buyers.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Quick answers</h2>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>Does “Destination warehouse” in the message placeholder let me choose the dispatch warehouse?</summary>
+          <p><strong>No.</strong> The message field is optional. The <a href="/answers/inquiry-form-required-fields">inquiry form required fields</a> answer describes it as a place for destination notes, timing or document needs. Published routing uses the delivery address, with the nearest stocked warehouse first, and the ship-from location is confirmed on inquiry.</p>
+        </details>
+        <details class="faq">
+          <summary>Which warehouses can an EU pallet ship from?</summary>
+          <p>France (main), Germany and Spain. The nearest stocked warehouse to the delivery address is used first. A UK warehouse option applies to selected SKUs for UK delivery addresses. See <a href="/fulfilment">fulfilment</a>.</p>
+        </details>
+        <details class="faq">
+          <summary>Is the message field required?</summary>
+          <p><strong>No.</strong> Country or delivery country, contact name, email, phone, SKU interest, pallet quantity and intended use are required. The message, company legal name, and VAT or company registration are not marked required.</p>
+        </details>
+        <details class="faq">
+          <summary>What should I write in the optional message?</summary>
+          <p>Destination notes, timing or document needs, such as TPED0036 on request. Include the full delivery address so routing can be confirmed.</p>
+        </details>
+        <details class="faq">
+          <summary>Does a Republic of Ireland address use the UK warehouse if I write UK in the message?</summary>
+          <p><strong>No.</strong> A Republic of Ireland address uses the EU warehouse network. Northern Ireland addresses follow the published UK path. See <a href="/answers/ireland-vs-uk-addresses">Ireland vs UK addresses</a>. The message does not change those published paths.</p>
+        </details>
+        <details class="faq">
+          <summary>Which document can a qualified buyer ask for?</summary>
+          <p>Qualified B2B buyers can request <strong>TPED0036</strong> cylinder conformity on request against the SKU inquired, and can ask for the current document list. There is no public certificate download pack.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="related">
+      <h2>Related answers &amp; pages</h2>
+      <div class="related">
+        <div class="card"><h3><a href="/answers/uk-full-container-reference">UK full-container reference</a></h3><p>About 12096 pcs is a UK FastGas ~670g full-container reference, confirmed on quote — not a piece count for the EU 24-pallet truck or 26-pallet container tiers.</p></div>
+        <div class="card"><h3><a href="/answers/brand-packaging-as-supplied">Brand packaging as supplied</a></h3><p>FastGas ~670g is described as brand packaging as supplied — fixed current pack. That is not a published private-label offer.</p></div>
+        <div class="card"><h3><a href="/answers/special-loads-may-differ">Special loads may differ</a></h3><p>EU 666g product rows say special loads may differ and are confirmed on inquiry. 504 pcs stays the default; 432 pcs is the published special load, not the default.</p></div>
+        <div class="card"><h3><a href="/answers/destination-warehouse-message-field">“Destination warehouse” in the message field</a></h3><p>The optional message placeholder is not a warehouse picker. Ship-from follows the delivery address, nearest stocked warehouse first, confirmed on inquiry.</p></div>
+        <div class="card"><h3><a href="/answers/distributors-importers-traders">Distributors, importers and traders</a></h3><p>Verified distributors, wholesale purchasers, registered importers and traders can inquire. Same 1 pallet MOQ. No samples. No published territories or prices.</p></div>
+        <div class="card"><h3><a href="/answers/purity-pack-claim">Purity pack claim</a></h3><p>A 99.9% purity line on Sixth Wave or Black Cobra pack art is a pack claim — not a published COA. TPED0036 on request.</p></div>
+        <div class="card"><h3><a href="/answers/inquiry-form-required-fields">Inquiry form required fields</a></h3><p>Phone, email, contact name, delivery country, SKU, pallet quantity and intended use are required on the site form. Company legal name and VAT are optional.</p></div>
+        <div class="card"><h3><a href="/answers/pallet-quantity">Pallet quantity</a></h3><p>Default 504 · MOQ 1 pallet · packing 6/carton.</p></div>
+        <div class="card"><h3><a href="/answers/moq-one-pallet">Minimum order: one pallet</a></h3><p>Wholesale starts at 1 pallet. A carton or loose cylinders is not an orderable unit. No samples.</p></div>
+        <div class="card"><h3><a href="/answers/un1070-e942-tped0036">UN1070, E942 and TPED0036</a></h3><p>Three different labels: transport ID, food-additive pack marking, and cylinder conformity on request. Not one document.</p></div>
+        <div class="card"><h3><a href="/answers/fastgas-mark-vs-uk-sku">FastGas pack mark vs UK SKU</a></h3><p>A FastGas mark on Exotic Whip 3.3L / 2000g is pack marking only — not the UK warehouse FastGas ~670g SKU.</p></div>
+        <div class="card"><h3><a href="/answers/sixth-wave-vs-cream-deluxe-vs-black-cobra">Sixth Wave vs Cream Deluxe vs Black Cobra</a></h3><p>The three EU 666g lines share fill and default pallet counts. Name the line you want quoted. Not FastGas or Exotic Whip 2000g.</p></div>
+        <div class="card"><h3><a href="/answers/lead-time">Delivery lead time</a></h3><p>EU stock ready — typically within 7 days after payment.</p></div>
+        <div class="card"><h3><a href="/answers/quote-validity">Quote validity</a></h3><p>Wholesale quotes stay valid for 1 week. Freight is quoted by delivery address. No public prices.</p></div>
+        <div class="card"><h3><a href="/answers/after-you-inquire">After you inquire</a></h3><p>A quote to your address, valid 1 week. The 7-day working target starts after payment, not at submit.</p></div>
+        <div class="card"><h3><a href="/answers/ddp-door-to-door">DDP / door-to-door</a></h3><p>How to inquire for delivered freight quotes.</p></div>
+        <div class="card"><h3><a href="/fulfilment">Fulfilment</a></h3><p>EU warehouse network (FR / DE / ES) and UK warehouse option for selected SKUs.</p></div>
+        <div class="card"><h3><a href="/documents">Documents hub</a></h3><p>TPED0036 on request — ask for the current document list.</p></div>
+        <div class="card"><h3><a href="/answers/sds-documents-on-request">SDS &amp; documents on request</a></h3><p>TPED0036, the current document list, and SDS if applicable — ask; not a standing pack.</p></div>
+        <div class="card"><h3><a href="/answers/how-to-inquire">How to inquire</a></h3><p>What to include for a B2B wholesale quote.</p></div>
+        <div class="card"><h3><a href="/answers/whatsapp-follow-up">WhatsApp follow-up</a></h3><p>Message Jay on WhatsApp +852 57143665 with the same inquiry facts. Quote valid 1 week. No public prices.</p></div>
+        <div class="card"><h3><a href="/answers/no-public-prices">No public list prices</a></h3><p>Public pages show specifications only. Inquire for a wholesale quote to your address, valid 1 week.</p></div>
+        <div class="card"><h3><a href="/answers/northern-ireland-addresses">Northern Ireland addresses</a></h3><p>A Northern Ireland address follows the UK path, not the Republic of Ireland EU-network path. Include the full address.</p></div>
+        <div class="card"><h3><a href="/answers/who-can-buy">Who can buy</a></h3><p>Verified B2B foodservice / industrial only — recreational declined.</p></div>
+        <div class="card"><h3><a href="/answers/receiving-un1070-pallet">Receiving a UN1070 pallet</a></h3><p>Goods-in notes for a pallet from a DG carrier.</p></div>
+        <div class="card"><h3><a href="/answers/storing-un1070-cylinders">Storing UN1070 cylinders</a></h3><p>After delivery: upright, cool, dry and ventilated — pack labelling and site rules first.</p></div>
+        <div class="card"><h3><a href="/answers/un1070-dangerous-goods">UN1070 DG shipping</a></h3><p>Class 2.2 / 5.1 — approved DG carriers, no postal routes.</p></div>
+        <div class="card"><h3><a href="/answers/tped-0036">TPED 0036</a></h3><p>Cylinder conformity on request for qualified B2B buyers.</p></div>
+        <div class="card"><h3><a href="/answers/no-samples">No samples</a></h3><p>Why CreamTank does not ship sample packs (UN1070 DG).</p></div>
+        <div class="card"><h3><a href="/answers/large-format-cream-chargers">Large-format cream chargers</a></h3><p>Pallet wholesale of large-format cylinders (666g / 2000g / ~670g), not small retail charger parcels. No samples.</p></div>
+        <div class="card"><h3><a href="/answers/eu-b2b-buying">EU B2B buying</a></h3><p>Foodservice vs consumer use — B2B only, not legal advice.</p></div>
+        <div class="card"><h3><a href="/answers/food-grade-e942">Food-grade E942</a></h3><p>What food-grade N₂O cream chargers (E942) are for.</p></div>
+        <div class="card"><h3><a href="/answers/uk-delivery">UK delivery</a></h3><p>UK warehouse option for selected SKUs (FastGas ~670g).</p></div>
+        <div class="card"><h3><a href="/answers/uk-catering-wholesale">UK catering wholesale</a></h3><p>Buying food-grade cream chargers for verified UK catering buyers — commercial information, not legal advice.</p></div>
+        <div class="card"><h3><a href="/answers/german-delivery">German delivery</a></h3><p>Germany warehouse stock ready; nearest FR/DE/ES warehouse first.</p></div>
+        <div class="card"><h3><a href="/answers/france-delivery">France delivery</a></h3><p>Main EU warehouse for 666g cream charger lines.</p></div>
+        <div class="card"><h3><a href="/answers/spain-delivery">Spain delivery</a></h3><p>EU warehouse network node for Spanish destinations.</p></div>
+        <div class="card"><h3><a href="/answers/italy-delivery">Italy delivery</a></h3><p>IT addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/netherlands-delivery">Netherlands delivery</a></h3><p>NL addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/belgium-delivery">Belgium delivery</a></h3><p>BE addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/poland-delivery">Poland delivery</a></h3><p>PL addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/ireland-delivery">Ireland delivery</a></h3><p>IE addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/ireland-vs-uk-addresses">Ireland vs UK addresses</a></h3><p>ROI uses the EU FR/DE/ES network, not the UK warehouse path. UK addresses follow the selected-SKU UK option.</p></div>
+        <div class="card"><h3><a href="/answers/portugal-delivery">Portugal delivery</a></h3><p>PT addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/austria-delivery">Austria delivery</a></h3><p>AT addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/czech-delivery">Czech Republic delivery</a></h3><p>CZ addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/hungary-delivery">Hungary delivery</a></h3><p>HU addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/sweden-delivery">Sweden delivery</a></h3><p>SE addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/denmark-delivery">Denmark delivery</a></h3><p>DK addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/finland-delivery">Finland delivery</a></h3><p>FI addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/romania-delivery">Romania delivery</a></h3><p>RO addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/slovakia-delivery">Slovakia delivery</a></h3><p>SK addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/greece-delivery">Greece delivery</a></h3><p>GR addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/croatia-delivery">Croatia delivery</a></h3><p>HR addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/bulgaria-delivery">Bulgaria delivery</a></h3><p>BG addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/slovenia-delivery">Slovenia delivery</a></h3><p>SI addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/lithuania-delivery">Lithuania delivery</a></h3><p>LT addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/latvia-delivery">Latvia delivery</a></h3><p>LV addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/estonia-delivery">Estonia delivery</a></h3><p>EE addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/luxembourg-delivery">Luxembourg delivery</a></h3><p>LU addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/malta-delivery">Malta delivery</a></h3><p>MT addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/cyprus-delivery">Cyprus delivery</a></h3><p>CY addresses ship from the EU warehouse network (FR/DE/ES).</p></div>
+        <div class="card"><h3><a href="/answers/switzerland-delivery">Switzerland delivery</a></h3><p>CH addresses are quoted from the EU warehouse network (FR/DE/ES). Outside the EU customs area — timing confirmed on inquiry.</p></div>
+      </div>
+    </section>
+
+    <section id="cta">
+      <div class="contact-box">
+        <h3>Inquire for a B2B wholesale quote</h3>
+        <p>Verified foodservice, bakery, food-processing or industrial buyers only. Include destination, SKU preference, pallet quantity and lawful end use. Contact Jay via email, WhatsApp or Telegram.</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="/#inquiry">Request a wholesale quote</a>
+          <a class="btn btn-secondary" href="mailto:creamtank@mail.grokbot.com">Email creamtank@mail.grokbot.com</a>
+          <a class="btn btn-ghost" href="https://wa.me/85257143665" target="_blank" rel="noopener">WhatsApp +852 57143665</a>
+          <a class="btn btn-ghost" href="https://t.me/Jay_z189" target="_blank" rel="noopener">Telegram @Jay_z189</a>
+        </div>
+      </div>
+    </section>
+    <footer class="site">
+      <div class="grid">
+        <div>
+          <strong>CreamTank</strong><br />
+          Wholesale food-grade N₂O cream chargers · EU warehouses (France, Germany, Spain) &amp; UK fulfilment
+        </div>
+        <div>
+          <strong>WhatsApp</strong><br />
+          <a href="https://wa.me/85257143665">+852 57143665</a><br />
+          <a href="https://t.me/Jay_z189" target="_blank" rel="noopener">Telegram @Jay_z189</a>
+        </div>
+        <div>
+          <strong>Email</strong><br />
+          <a href="mailto:creamtank@mail.grokbot.com">creamtank@mail.grokbot.com</a>
+        </div>
+      </div>
+      <p class="fine">© CreamTank. All rights reserved. · <a href="/products">Products</a> · <a href="/fulfilment">Fulfilment</a> · <a href="/documents">Documents</a> · <a href="/answers">Answers</a> · <a href="/#faq">FAQ</a> · <a href="/#inquiry">Contact</a></p>
+    </footer>
+  </div>
+</body>
+</html>
