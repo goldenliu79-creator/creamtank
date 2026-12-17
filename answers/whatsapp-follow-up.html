@@ -109,6 +109,12 @@
     }
     .spec-table th { color: var(--muted); font-weight: 600; width: 38%; background: var(--surface2); }
     .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: 0; }
+    @media (max-width: 383px) {
+      .spec-table, .spec-table tbody, .spec-table tr, .spec-table th, .spec-table td { display: block; width: 100%; }
+      .spec-table th { width: 100%; }
+      .two-col > * { min-width: 0; }
+    }
+
     .faq-list { display: grid; gap: 0.75rem; }
     details.faq {
       background: var(--surface); border: 1px solid var(--line);
